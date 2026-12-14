@@ -1,0 +1,14 @@
+server {
+    listen 8080;
+    root /usr/share/nginx/html;
+
+    # API calls go to the gateway; its address comes from API_UPSTREAM at container start.
+    location /api/ {
+        proxy_pass ${API_UPSTREAM};
+    }
+
+    # Everything else is the Angular app.
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}

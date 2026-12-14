@@ -1,0 +1,54 @@
+main {
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font-family: system-ui, sans-serif;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 1.5rem;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  button {
+    width: 100%;
+    padding: 0.35rem 0.6rem;
+    border: 0;
+    background: none;
+    text-align: left;
+    text-transform: capitalize;
+    cursor: pointer;
+    border-radius: 6px;
+
+    &:hover,
+    &.active {
+      background: #eef;
+    }
+  }
+}
+
+.detail h2 {
+  text-transform: capitalize;
+}
+
+.types span {
+  display: inline-block;
+  margin-right: 0.4rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: #eee;
+}
+
+.error {
+  color: #b00020;
+}
+
+.hint {
+  color: #777;
+}
